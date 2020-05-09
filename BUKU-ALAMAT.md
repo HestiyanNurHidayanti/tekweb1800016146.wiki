@@ -40,5 +40,8 @@
 17. Perintah tersebut akan menciptakan folder dist pada proyek Angular. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat.
 ![image](https://user-images.githubusercontent.com/62319661/79255233-20ed7c00-7eb0-11ea-837a-b3736ac6338c.png)
 
-selama pembuatan buku alamat ini terdapat berbagai masalah yang di dominasi dari error coding. jadi sangat di anjurkan untuk melihat dan memahami lebih detail dan jelas apa saja fungsi yang harus dimasukkan dan kemana arah fungsi tersebut di tujukan. 
+CATATAN SELAMA PEMBUATAN APLIKASI BUKU ALAMAT
+Sering terjadi error pada file app.component.ts, app.component.html, dan tambah-alamat.component, hal ini terjadi karena banyaknya kesalahan penulisan. error juga terjadi ketika dilakukannya penambahan alamat yang hanya bisa dilakukan apabila penambahan data dari MySQL, ternyata ada kesalahan antara penulisan, jadi penulisan pada sebuah fungsi harus sama pada setiap komponent sehingga apabila funsgi itu dipanggil, ia dapat bekerja.
+
+kendala terberat pada pembuatan aplikasi buku-alamat ini adalah menyinkronkan antara setiap pembaharuan dengan kode-kode atau file-file yang terkait. yang terpenting harus jeli atau paham bagaimana cara melihat letak errornya.selama pembuatan buku alamat ini terdapat berbagai masalah yang di dominasi dari error coding. jadi sangat di anjurkan untuk melihat dan memahami lebih detail dan jelas apa saja fungsi yang harus dimasukkan dan kemana arah fungsi tersebut di tujukan. 
 
